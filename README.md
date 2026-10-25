@@ -8,7 +8,7 @@ $ cat about.json
 ```
 ```json
 {
-  "age": 16,
+  "age": 17,
   "role": "IT Intern",
   "company": "PicPay",
   "location": "São Paulo, BR",
