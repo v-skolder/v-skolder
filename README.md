@@ -26,27 +26,6 @@ $ cat about.json
 }
 ```
 
----
-
-```bash
-$ ls -la skills/
-```
-```
-drwxr-xr-x  programming_languages/
-├── Python        ███████████████░░░░░  75%
-├── Java          ███████████████░░░░░  75%
-├── SQL           ████████████░░░░░░░░  60%
-├── JavaScript    ██████████░░░░░░░░░░  50%
-└── Kotlin        ██████░░░░░░░░░░░░░░  30%  ← growing fast
-
-drwxr-xr-x  tools/
-├── Git         ████████████████░░░░  80%
-├── PySpark     ████████████░░░░░░░░  60%
-├── Linux       ██████████░░░░░░░░░░  50%
-├── LangChain   ██████░░░░░░░░░░░░░░  30%  ← growing fast
-└── Docker      ██████░░░░░░░░░░░░░░  30%
-```
-
 ```bash
 $ git log --graph --pretty=oneline
 ```
